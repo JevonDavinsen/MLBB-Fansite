@@ -4,6 +4,8 @@ A fan-made guide to **Mobile Legends: Bang Bang**, designed and built end to end
 
 **Live site:** [mlbb-fansite.vercel.app](https://mlbb-fansite.vercel.app)
 
+![The patch page of the MLBB fan site](docs/screenshot-patch.png)
+
 ## What's inside
 
 - **Heroes** – all 134 heroes, each with a build, emblem and lane based on community match statistics. Search finds any hero instantly.
