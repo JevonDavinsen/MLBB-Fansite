@@ -1,0 +1,127 @@
+/* =========================================================
+   DAFTAR ITEM MLBB (ensiklopedia).
+   Nama & kategori dari Mobile Legends Wiki (Fandom, CC-BY-SA).
+   Deskripsi ditulis sendiri, singkat (tanpa angka stat).
+   Format: [nama, "final" | "komponen", deskripsi]
+   Gambar opsional: img/items/<slug-item>.png (.jpg/.webp)
+     contoh: img/items/blade-of-despair.png
+   Item yang muncul di dua kategori (Winter Crown, Fleeting Time,
+   Sky Piercer, Expert Gloves) ditampilkan di kategori utamanya saja.
+   ========================================================= */
+window.ITEMS = [
+  { cat: "Attack", icon: "physical", desc: "Item physical attack, crit, attack speed, dan penetration.", items: [
+    ["Malefic Gun", "final", "Attack speed + jangkauan basic attack lebih jauh."],
+    ["Great Dragon Spear", "final", "Crit dan lonjakan move speed setelah ultimate."],
+    ["Sea Halberd", "final", "Damage tambahan + anti-heal untuk marksman."],
+    ["Rose Gold Meteor", "final", "Physical attack + perisai saat HP kritis."],
+    ["Hunter Strike", "final", "Penetration + move speed burst setelah serangan beruntun."],
+    ["Blade of Despair", "final", "Physical attack terbesar, ekstra damage ke target low HP."],
+    ["Blade of the Heptaseas", "final", "Burst damage ekstra saat membuka serangan."],
+    ["Windtalker", "final", "Attack speed + move speed, damage petir berkala."],
+    ["Endless Battle", "final", "True damage setelah memakai skill, sedikit lifesteal."],
+    ["Berserker's Fury", "final", "Inti build crit: crit chance & crit damage."],
+    ["Haas' Claws", "final", "Lifesteal + crit, makin kuat saat HP rendah."],
+    ["Malefic Roar", "final", "Physical penetration, makin efektif vs armor tinggi."],
+    ["Sky Piercer", "final", "Item scaling yang bisa langsung menghabisi target sekarat."],
+    ["War Axe", "final", "Damage & spell vamp bertambah selama bertarung."],
+    ["Wind of Nature", "final", "Kebal physical damage sesaat (aktif)."],
+    ["Golden Staff", "final", "Basic attack memicu efek on-hit lebih sering."],
+    ["Corrosion Scythe", "final", "Attack speed + damage tambahan yang memperlambat lawan."],
+    ["Demon Hunter Sword", "final", "Damage berdasarkan HP lawan, andalan anti-tank."],
+    ["Swift Crossbow", "komponen", "Komponen attack speed."],
+    ["Magic Blade", "komponen", "Komponen physical attack + lifesteal."],
+    ["Fury Hammer", "komponen", "Komponen physical attack + penetration."],
+    ["Rogue Meteor", "komponen", "Komponen physical attack + move speed."],
+    ["Ogre Tomahawk", "komponen", "Komponen physical attack + HP."],
+    ["Legion Sword", "komponen", "Komponen physical attack menengah."],
+    ["Regular Spear", "komponen", "Komponen physical attack + attack speed."],
+    ["Iron Hunting Bow", "komponen", "Komponen attack speed + slow."],
+    ["Vampire Mallet", "komponen", "Komponen lifesteal."],
+    ["Javelin", "komponen", "Komponen critical chance."],
+    ["Knife", "komponen", "Komponen attack speed dasar."],
+    ["Dagger", "komponen", "Komponen physical attack dasar."],
+    ["Power Potion", "komponen", "Konsumsi: physical attack sementara."]
+  ]},
+  { cat: "Magic", icon: "magic", desc: "Item magic power, cooldown, mana, dan magic penetration.", items: [
+    ["Wishing Lantern", "final", "Damage ekstra berdasarkan HP lawan untuk mage."],
+    ["Flask of the Oasis", "final", "Memperkuat heal & shield untuk support."],
+    ["Genius Wand", "final", "Magic penetration + kurangi magic defense lawan."],
+    ["Lightning Truncheon", "final", "Damage petir tambahan dari skill, untuk burst mage."],
+    ["Blood Wings", "final", "Magic power besar + perisai, bertahan dari burst."],
+    ["Starlium Scythe", "final", "True damage tambahan setelah skill mengenai lawan."],
+    ["Necklace of Durance", "final", "Spell vamp + anti-heal untuk mage dan support."],
+    ["Glowing Wand", "final", "Burn berkelanjutan + anti-heal."],
+    ["Ice Queen Wand", "final", "Skill memberi slow pada lawan."],
+    ["Concentrated Energy", "final", "Spell vamp + HP, sustain di tengah fight."],
+    ["Holy Crystal", "final", "Magic power yang makin besar seiring level."],
+    ["Divine Glaive", "final", "Magic penetration persentase, anti magic defense."],
+    ["Clock of Destiny", "final", "HP, mana & magic power yang terus bertambah."],
+    ["Winter Crown", "final", "Membekukan diri sesaat untuk lolos dari burst (aktif)."],
+    ["Fleeting Time", "final", "Ultimate cooldown berkurang saat ikut kill/assist."],
+    ["Feather of Heaven", "final", "Attack speed + magic power untuk hero hybrid."],
+    ["Enchanted Talisman", "final", "Cooldown reduction + regen mana."],
+    ["Elegant Gem", "komponen", "Komponen mana + regen mana."],
+    ["Exotic Veil", "komponen", "Komponen HP + magic power."],
+    ["Azure Blade", "komponen", "Komponen magic power + cooldown."],
+    ["Tome of Evil", "komponen", "Komponen magic power menengah."],
+    ["Magic Wand", "komponen", "Komponen magic power + move speed."],
+    ["Mystic Container", "komponen", "Komponen magic power + perisai kecil."],
+    ["Expert Gloves", "komponen", "Komponen hybrid (attack & magic)."],
+    ["Book of Sages", "komponen", "Komponen magic power besar."],
+    ["Magic Necklace", "komponen", "Komponen regen mana dasar."],
+    ["Power Crystal", "komponen", "Komponen magic power dasar."],
+    ["Mystery Codex", "komponen", "Komponen magic power + regen."],
+    ["Lantern of Hope", "komponen", "Komponen magic power + cooldown."],
+    ["Flower of Hope", "komponen", "Komponen regen HP + mana."],
+    ["Magic Potion", "komponen", "Konsumsi: magic power sementara."]
+  ]},
+  { cat: "Defense", icon: "defense", desc: "Item HP, physical & magic defense, dan anti-heal.", items: [
+    ["Radiant Armor", "final", "Magic defense yang menguat saat terkena magic damage."],
+    ["Chastise Pauldron", "final", "Defense + memperlambat attack speed lawan sekitar."],
+    ["Brute Force Breastplate", "final", "Defense & move speed yang menumpuk saat memakai skill."],
+    ["Immortality", "final", "Hidup kembali sekali setelah mati."],
+    ["Dominance Ice", "final", "Anti-heal + kurangi attack speed lawan."],
+    ["Valkyrie's Shield", "final", "Perisai pelindung untuk frontline."],
+    ["Oracle", "final", "Memperkuat heal & shield yang diterima."],
+    ["Athena's Shield", "final", "Magic defense tinggi + perisai saat terkena magic burst."],
+    ["Antique Cuirass", "final", "Kurangi physical attack lawan yang menyerangmu."],
+    ["Guardian Helmet", "final", "HP besar + regen HP cepat di luar combat."],
+    ["Cursed Helmet", "final", "Aura magic damage ke lawan di sekitar."],
+    ["Thunder Belt", "final", "True damage + slow dari skill berikutnya."],
+    ["Queen's Wings", "final", "Kurangi damage yang diterima saat HP rendah."],
+    ["Blade Armor", "final", "Pantulkan physical damage ke penyerang."],
+    ["Steel Legplates", "komponen", "Komponen physical defense."],
+    ["Dreadnaught Armor", "komponen", "Komponen physical defense menengah."],
+    ["Black Ice Shield", "komponen", "Komponen defense + cooldown."],
+    ["Silence Robe", "komponen", "Komponen magic defense + HP."],
+    ["Molten Essence", "komponen", "Komponen HP + aura damage."],
+    ["Ares Belt", "komponen", "Komponen HP besar."],
+    ["Hero's Ring", "komponen", "Komponen HP + cooldown."],
+    ["Healing Necklace", "komponen", "Komponen regen HP."],
+    ["Magic Resist Cloak", "komponen", "Komponen magic defense dasar."],
+    ["Leather Jerkin", "komponen", "Komponen physical defense dasar."],
+    ["Vitality Crystal", "komponen", "Komponen HP dasar."],
+    ["Rock Potion", "komponen", "Konsumsi: defense sementara."]
+  ]},
+  { cat: "Movement", icon: "boots", desc: "Sepatu: satu per hero, menentukan move speed dan stat tambahan.", items: [
+    ["Warrior Boots", "final", "Physical defense, cocok lawan tim physical."],
+    ["Tough Boots", "final", "Magic defense + kurangi durasi crowd control."],
+    ["Swift Boots", "final", "Attack speed, untuk marksman."],
+    ["Arcane Boots", "final", "Magic penetration, untuk mage."],
+    ["Magic Shoes", "final", "Cooldown reduction."],
+    ["Rapid Boots", "final", "Move speed besar di luar combat."],
+    ["Demon Shoes", "final", "Regen mana setelah kill/assist."],
+    ["Boots", "komponen", "Sepatu dasar, bahan semua boots."]
+  ]},
+  { cat: "Jungling", icon: "jungle", desc: "Item jungle, butuh battle spell Retribution.", items: [
+    ["Flame Retribution", "final", "Retribution memberi burn & sustain."],
+    ["Ice Retribution", "final", "Retribution memperlambat target."],
+    ["Bloody Retribution", "final", "Retribution mencuri damage lawan."]
+  ]},
+  { cat: "Roaming", icon: "roam", desc: "Efek roam yang dipasang ke sepatu roamer.", items: [
+    ["Active - Conceal", "final", "Buat tim tak terlihat sementara untuk inisiasi."],
+    ["Passive - Encourage", "final", "Bantu tim dengan bonus saat bertarung bersama."],
+    ["Passive - Favor", "final", "Regen tambahan untuk teman di sekitar."],
+    ["Passive - Dire Hit", "final", "Damage tambahan berdasarkan HP lawan."]
+  ]}
+];
