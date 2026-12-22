@@ -1,6 +1,6 @@
 # MLBB Fan Site
 
-A fan-made guide to **Mobile Legends: Bang Bang**, designed and built end to end by [Jevon Davinsen](https://jevondavinsen.framer.website). Still in progress.
+A fan-made guide to **Mobile Legends: Bang Bang**, designed and built end to end by [Jevon Davinsen](https://jevondavinsen.vercel.app). Still in progress.
 
 **Live site:** [mlbb-fansite.vercel.app](https://mlbb-fansite.vercel.app)
 
